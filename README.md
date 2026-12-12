@@ -60,7 +60,9 @@ A Java-based web application for bidirectional Morse code translation. Features 
 </p>
 
 <p align="center">
-<b>Repository:</b> Coming soon
+<a href="https://github.com/Ajay14-08/MorseMate">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 </p>
 
 </td>
