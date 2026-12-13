@@ -84,7 +84,9 @@ A collaborative campus canteen management and ordering project. Developed as a t
 </p>
 
 <p align="center">
-<a href="https://github.com/JavaBool/CampusQ">View Repository →</a>
+<a href="https://github.com/JavaBool/CampusQ">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 </p>
 
 </td>
@@ -129,7 +131,12 @@ A collaborative campus canteen management and ordering project. Developed as a t
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajay14-08&layout=compact&theme=tokyonight&langs_count=8)
+<img src="https://skillicons.dev/icons?i=cpp,java&perline=2" alt="C++ and Java" />
+
+<br/>
+
+![C++](https://img.shields.io/badge/C%2B%2B-Primary-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Primary-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 </div>
 
